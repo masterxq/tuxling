@@ -1,0 +1,99 @@
+# Motorola Moto G60s
+
+MediaTek Helio G95 (MT6785), codename lisbon. Kernel: mainline Linux 7.3 with our drivers
+([masterxq/linux](https://github.com/masterxq/linux)).
+
+🟢 nice to use every day · 🟡 works with limits · 🔴 missing · ⚪ not tested
+
+Last updated: 2026-12-05
+
+## Living next to Android
+
+Linux lives behind Android's user data and starts from the first boot slot; Android stays on the second slot and
+keeps all its data. A "Start Android" entry switches over. The installer is not published yet.
+
+## Display and graphics
+
+| Part | State | Notes |
+|---|---|---|
+| Display | 🟢 | 1080x2460 panel through mainline mediatek-drm (DSI, DSC bridge), backlight |
+| Touch | 🟢 | own driver ilitek-tddi-spi |
+| GPU | 🟢 | Mali-G76 MC4 with panfrost: OpenGL ES 3.1, Vulkan 1.3 (PanVK), frequency scaling |
+
+## Video
+
+| Part | State | Notes |
+|---|---|---|
+| Video decoder | 🟢 | H.264, HEVC, MPEG-2, MPEG-4, H.263, VP8, VP9, without firmware |
+| Video encoder | 🟢 | H.264, HEVC |
+| Format converter (MDP) | 🟢 | free driver, VA-API |
+| Playback in apps | 🟡 | Firefox and the video player through VA-API |
+| JPEG encoder | 🟢 | used for photos |
+
+## Camera
+
+Hardware image processor through our own libcamera pipeline handler: raw path, image processing, multi-frame
+merge. Camera app: omacam.
+
+| Part | State | Notes |
+|---|---|---|
+| Main camera (64 MP) | 🟢 | phase-detect autofocus |
+| Ultra wide | 🟢 | multi-frame photos |
+| Macro | 🟢 | usable as a magnifier |
+| Front camera | 🟡 | one mode |
+| Depth sensor | 🔴 | no driver |
+| Flash and torch | 🟢 | |
+
+## Modem
+
+| Part | State | Notes |
+|---|---|---|
+| Mobile data (LTE) | 🟢 | ModemManager and NetworkManager |
+| Calls | 🟢 | the call falls back to 2G; VoLTE missing |
+| SMS | 🟡 | works on LTE; SMS over IMS missing |
+| Dual SIM | 🟢 | both cards active, separate cards for calls and data |
+
+## Wireless
+
+| Part | State | Notes |
+|---|---|---|
+| Wi-Fi | 🟢 | hotspot next to the Wi-Fi connection |
+| Bluetooth | 🟡 | on/off and scanning; pairing and audio not tested |
+| GNSS | 🟡 | positions to geoclue |
+| NFC | 🟡 | neard |
+
+## Sensors and input
+
+| Part | State | Notes |
+|---|---|---|
+| Accelerometer, gyroscope, compass, light, proximity | 🟢 | through the sensor hub, screen rotation |
+| Gestures | 🟢 | through the sensor hub, can wake the phone |
+| Body proximity (SAR) | 🟡 | lowers transmit power near the body, tuning open |
+| Fingerprint | 🟢 | unlocks the lock screen |
+| Buttons | 🟢 | all four, including the assistant key |
+| Vibration, status LED | 🟢 | |
+
+## Audio
+
+| Part | State | Notes |
+|---|---|---|
+| Speaker, earpiece, microphones | 🟢 | PipeWire |
+| Call audio | 🟢 | |
+| Headset over Bluetooth | ⚪ | |
+
+## Power
+
+| Part | State | Notes |
+|---|---|---|
+| Battery gauge | 🟢 | own driver: percent, energy, power, capacity learning |
+| Charging | 🟢 | up to 3 A, USB-PD 9 V, OTG |
+| Sleep | 🟢 | deep sleep at 10 to 19 mA |
+| CPU frequency | 🟢 | |
+| Thermal | 🟢 | throttles CPU and GPU |
+
+## Other
+
+| Part | State | Notes |
+|---|---|---|
+| microSD | 🟢 | |
+| Watchdog | 🟢 | |
