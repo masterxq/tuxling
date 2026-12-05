@@ -22,7 +22,7 @@ The name is a little Tux: Linux, small enough for your pocket.
 - **Back navigation:** a system-wide back button in the navigation bar. In the adapted apps it first closes the
   topmost thing (a menu, a selection, a search) and only then goes back a page.
 - **Android Auto:** the phone works as the phone side of Android Auto in the car.
-- **Dual SIM:** two SIM cards at once, with separate choices for calls and data.
+- **Dual SIM:** two SIM cards at once, with separate choices for calls and data ([how it works](dual-sim.md)).
 - **Signal:** [Sigmo](https://github.com/masterxq/sigmo), a Signal client made for Plasma Mobile.
 - **Keyboard:** Keyloom, an on-screen keyboard with word prediction that learns as you type and on-device dictation.
 - **Camera:** photos as good as with the stock firmware, partly better: omacam uses the hardware image processor
