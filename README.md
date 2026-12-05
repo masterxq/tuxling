@@ -28,7 +28,7 @@ The name is a little Tux: Linux, small enough for your pocket.
 - **Camera:** omacam uses the hardware image processor directly through libcamera.
 - **Up to date:** our adapted Debian packages follow Debian automatically every week; the patches are reapplied and
   rebuilt, and a package only changes when everything still builds.
-- **117 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
+- **116 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
 
 ## Roadmap
 

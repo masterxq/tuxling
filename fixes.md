@@ -1,6 +1,6 @@
 # Fixed bugs
 
-117 bugs fixed in the software tuxling builds on, ordered by component. These are our own fixes, carried as patches in [pocket-debs](https://github.com/masterxq/pocket-debs); backports of upstream fixes are not counted.
+116 bugs fixed in the software tuxling builds on, ordered by component. A bug here means that a program did not do what it is meant to do: it crashed, hung, showed something wrong, lost input, kept a wrong state, woke the phone needlessly or a function did not work. Only our own fixes count, carried as patches in [pocket-debs](https://github.com/masterxq/pocket-debs); new features, translations, speed-ups, fixes of our own earlier patches and backports of upstream fixes are not counted.
 
 ## Plasma Mobile
 - A SIM swapped in later reused the mobile data connection detected for the previous SIM ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0002-autodetectapn-bind-to-sim-no-autoconnect-several-modems.patch))
@@ -14,10 +14,10 @@
 - A notification action tapped on the lock screen ran on a much later, unrelated unlock ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0016-lockscreen-pending-action-only-if-unlock-follows.patch))
 - Without authentication, opening the keypad unlocked without running the pending notification action ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0016-lockscreen-pending-action-only-if-unlock-follows.patch))
 - Inline replies in the action drawer could not be typed, the drawer never got keyboard focus ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0018-actiondrawer-keyboard-input-for-inline-replies.patch))
-- The PIN labels of the lock screen stayed untranslated ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0019-lockscreen-translate-the-pin-labels.patch))
-- The age of notifications on the lock screen ("5m ago") stayed untranslated ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0024-notifications-privacy-levels-lock-screen-popups-drawer.patch))
+- The PIN labels of the lock screen stayed untranslated: the code looked them up in the wrong translation domain ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0019-lockscreen-translate-the-pin-labels.patch))
+- The age of notifications on the lock screen ("5m ago") stayed untranslated: the code looked it up in the wrong translation domain ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0024-notifications-privacy-levels-lock-screen-popups-drawer.patch))
 - Notification cards on the lock screen were empty with the software renderer ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0025-notifications-summarized-status-bar-icons-long-press.patch))
-- Strings of the action drawer such as "Clear All Notifications" stayed untranslated ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0026-mobileshell-translate-in-the-domain-of-the-module.patch))
+- Strings of the action drawer such as "Clear All Notifications" stayed untranslated: the code looked them up in the wrong translation domain ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0026-mobileshell-translate-in-the-domain-of-the-module.patch))
 - An incoming call or notification that started the feedback daemon neither vibrated nor lit the LED ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0027-hapticsplugin-feedback-events-starting-the-daemon-not-twice.patch))
 - A key tap on the lock screen keypad that slid slightly became a swipe, losing the digit or closing the keypad ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0028-lockscreen-keys-keep-their-touch-while-the-finger-stays.patch))
 - The brightness slider stayed hidden until plasmashell restarted when PowerDevil started after the shell ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0030-screenbrightness-follow-powerdevil-starting-after-the-shell.patch))
@@ -27,7 +27,7 @@
 ## Mesa (Panfrost, PanVK)
 - A buffer whose KMS handle was exported could be recycled while another process still used it ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0001-panfrost-mark-bo-shared-on-kms-handle-export.patch))
 - MediaTek tiled (MM21) video frames imported through EGL were only partly detiled before Valhall, the rest stayed black or green ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0002-panfrost-fix-mtk-detiling-before-valhall.patch))
-- Vulkan devices of one process shared a single GPU address space before v10 ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0005-panvk-open-a-separate-drm-file-for-each-vkdevice-before-v10.patch))
+- Two Vulkan devices in one process shared one GPU address space, so their memory was not kept apart (before v10) ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0005-panvk-open-a-separate-drm-file-for-each-vkdevice-before-v10.patch))
 - Robust accesses to cube storage images were bounds-checked on truncated coordinates before v9 ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0006-panvk-check-cube-storage-image-bounds-before-v9.patch))
 - textureQueryLod returned a rounded level instead of the fractional LOD for trilinear samplers on Bifrost ([patch](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0007-pan-bi-panvk-keep-the-fractional-texturequerylod-for-triline.patch))
 - Texel offsets went the wrong way with MIRRORED_REPEAT on Bifrost, in three sampling paths (explicit LOD, explicit gradients, implicit LOD) (patches [1](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0008-panvk-fix-mirrored-repeat-texel-offsets-for-explicit-lod-bef.patch), [2](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0009-pan-bi-panvk-fix-mirrored-repeat-texel-offsets-for-explicit.patch), [3](https://github.com/masterxq/pocket-debs/blob/main/mesa/patches/0010-pan-bi-panvk-fix-mirrored-repeat-texel-offsets-with-implicit.patch))
@@ -48,7 +48,6 @@
 - Portal notifications with urgent priority never became critical ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-workspace/patches/0006-notificationmanager-visibility-per-view-lock-screen-hints.patch))
 - The display hint of portal notifications was read under the wrong name ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-workspace/patches/0006-notificationmanager-visibility-per-view-lock-screen-hints.patch))
 - Notification watchers only saw notifications that arrived after they registered, and never portal notifications ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-workspace/patches/0007-notificationmanager-watchers-get-existing-and-portal-notifications.patch))
-- The grouping model kept stale rows when a notification was replaced by one of another group ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-workspace/patches/0010-notificationmanager-group-by-conversation.patch))
 - Rebuilding notification groups during a model reset announced removed rows, which crashed views ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-workspace/patches/0010-notificationmanager-group-by-conversation.patch))
 
 ## KWin
@@ -62,7 +61,7 @@
 - Closed windows that were not painted (for example while locked) were never released, which made clients hang after a few notifications on the lock screen ([patch](https://github.com/masterxq/pocket-debs/blob/main/kwin/patches/0013-sliding-effects-do-not-keep-closed-windows-that-are-not-painted.patch))
 
 ## KOnlineAccounts
-- Adding or configuring an account always opened desktop System Settings instead of the settings app of the platform ([patch](https://github.com/masterxq/pocket-debs/blob/main/konlineaccounts/patches/0002-Open-the-settings-through-the-systemsettings-URL-sch.patch))
+- On a phone, adding or configuring an account opened the desktop System Settings instead of the phone's settings app ([patch](https://github.com/masterxq/pocket-debs/blob/main/konlineaccounts/patches/0002-Open-the-settings-through-the-systemsettings-URL-sch.patch))
 - A request for a new account did nothing while the accounts module was already open ([patch](https://github.com/masterxq/pocket-debs/blob/main/konlineaccounts/patches/0003-kcm-open-the-requested-page-also-when-already-shown-.patch))
 - The account creation dialog overflowed out of view in narrow windows ([patch](https://github.com/masterxq/pocket-debs/blob/main/konlineaccounts/patches/0003-kcm-open-the-requested-page-also-when-already-shown-.patch))
 - The Add button of the Nextcloud setup was out of view in small windows or with the on-screen keyboard ([patch](https://github.com/masterxq/pocket-debs/blob/main/konlineaccounts/patches/0004-nextcloud-add-with-Enter-keep-the-button-below-the-f.patch))
@@ -100,7 +99,7 @@
 ## Plasma Dialer
 - After ModemManager restarts each call was announced and deleted several times, and modem objects leaked ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0005-modem-daemon-connect-to-each-modem-once.patch))
 - The microphone was muted at login and the call screen showed its state at random ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0009-daemon-follow-the-microphone-state-of-callaudiod.patch))
-- Incoming calls while the screen was locked sent no notification, so the shell could not vibrate or show them ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0010-daemon-ringing-notification-also-on-the-lock-screen.patch))
+- On a locked phone the shell never learned about an incoming call, so it could neither vibrate nor show the call on the lock screen ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0010-daemon-ringing-notification-also-on-the-lock-screen.patch))
 - Renamed, renumbered or deleted contacts kept their old name in calls until the daemon restarted ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0011-telephony-look-numbers-up-through-the-data-sources.patch))
 - The IMEI sheet was built at start and logged a binding loop ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-dialer/patches/0016-dialer-create-the-IMEI-sheet-when-it-is-first-shown.patch))
 
