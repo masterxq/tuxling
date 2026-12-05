@@ -25,7 +25,8 @@ The name is a little Tux: Linux, small enough for your pocket.
 - **Dual SIM:** two SIM cards at once, with separate choices for calls and data.
 - **Signal:** [Sigmo](https://github.com/masterxq/sigmo), a Signal client made for Plasma Mobile.
 - **Keyboard:** Keyloom, an on-screen keyboard with word prediction that learns as you type and on-device dictation.
-- **Camera:** omacam uses the hardware image processor directly through libcamera.
+- **Camera:** photos as good as with the stock firmware, partly better: omacam uses the hardware image processor
+  directly through libcamera, with multi-frame merge and phase-detect autofocus.
 - **Up to date:** our adapted Debian packages follow Debian automatically every week; the patches are reapplied and
   rebuilt, and a package only changes when everything still builds.
 - **116 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
@@ -45,6 +46,7 @@ works smoothly.
 | Calls | 🟢 | no VoLTE yet |
 | SMS | 🟡 | |
 | GPU and games | 🟢 | Vulkan 1.3 (PanVK), OpenGL ES 3.1 |
+| Camera | 🟢 | all four cameras on the hardware image processor; photos as good as the stock firmware, partly better |
 | Signal | 🟢 | Sigmo |
 | Other messengers | 🟡 | |
 | Telegram | 🔴 | desktop app |
