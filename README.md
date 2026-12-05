@@ -68,7 +68,7 @@ tiresome to use on a phone.
 
 - Kernel: [masterxq/linux](https://github.com/masterxq/linux)
 - Mesa with PanVK fixes: [masterxq/mesa-lisbon](https://github.com/masterxq/mesa-lisbon)
-- Packages: [codeberg.org/moblix](https://codeberg.org/moblix)
+- Packages: [codeberg.org/tuxling](https://codeberg.org/tuxling)
 
 Developed with heavy AI assistance.
 
