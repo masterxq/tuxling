@@ -31,6 +31,10 @@ The name is a little Tux: Linux, small enough for your pocket.
   rebuilt, and a package only changes when everything still builds.
 - **116 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
 
+## Concepts
+
+Ideas for problems of today's Linux phones, one short page each: [concepts](concepts.md).
+
 ## Roadmap
 
 The phone is used every day. Whatever is missing goes on the list, whatever behaves oddly gets fixed, until it all
