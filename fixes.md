@@ -1,6 +1,6 @@
 # Fixed bugs
 
-116 bugs fixed in the software tuxling builds on, ordered by component. A bug here means that a program did not do what it is meant to do: it crashed, hung, showed something wrong, lost input, kept a wrong state, woke the phone needlessly or a function did not work. Only our own fixes count, carried as patches in [pocket-debs](https://github.com/masterxq/pocket-debs); new features, translations, speed-ups, fixes of our own earlier patches and backports of upstream fixes are not counted.
+120 bugs fixed in the software tuxling builds on, ordered by component. A bug here means that a program did not do what it is meant to do: it crashed, hung, showed something wrong, lost input, kept a wrong state, woke the phone needlessly or a function did not work. Only our own fixes count, carried as patches in [pocket-debs](https://github.com/masterxq/pocket-debs); new features, translations, speed-ups, fixes of our own earlier patches and backports of upstream fixes are not counted.
 
 ## Plasma Mobile
 - A SIM swapped in later reused the mobile data connection detected for the previous SIM ([patch](https://github.com/masterxq/pocket-debs/blob/main/plasma-mobile/patches/0002-autodetectapn-bind-to-sim-no-autoconnect-several-modems.patch))
@@ -109,6 +109,7 @@
 - Every layer push, pop or replace logged conflicting anchors and the replace transition could not move the page ([patch](https://github.com/masterxq/pocket-debs/blob/main/kf6-kirigami/patches/0004-pagerow-no-anchors-on-initial-layer-item.patch))
 - A focused text field could end up behind the on-screen keyboard when the window became lower ([patch](https://github.com/masterxq/pocket-debs/blob/main/kf6-kirigami/patches/0005-scrollablepage-keep-the-focused-item-visible.patch))
 - Pages logged a TypeError while the footer tool bar loaded ([patch](https://github.com/masterxq/pocket-debs/blob/main/kf6-kirigami/patches/0006-page-no-typeerror-while-the-footer-loads.patch))
+- A fast oblique swipe sideways between pages neither turned the page nor scrolled the list ([patch](https://github.com/masterxq/pocket-debs/blob/main/kf6-kirigami/patches/0007-columnview-swipe-along-the-larger-component.patch))
 
 ## feedbackd
 - Ending one LED feedback turned the LED off while another feedback was still running on it ([patch](https://github.com/masterxq/pocket-debs/blob/main/feedbackd/patches/0001-leds-highest-priority-pattern-restore-the-next.patch))
@@ -163,3 +164,6 @@
 
 ## Qt
 - Text fields in Qt WebEngine pages showed no on-screen keyboard on Wayland ([patch](https://github.com/masterxq/pocket-debs/blob/main/qt6-base/patches/0004-wayland-enable-text-input-when-the-focus-object-starts-accepting-input.patch))
+- After a tap or a swipe the item under the finger stayed hovered, and a tooltip bound to it stayed open; during a swipe every entry the finger passed lit up as under a mouse cursor ([patch](https://github.com/masterxq/pocket-debs/blob/main/qt6-declarative/patches/0001-quick-a-touch-point-does-not-hover.patch))
+- A slightly curved swipe up a list inside a sideways view turned the page, a slider in a scrolling page moved instead of the page, and a tap with a rolling fingertip became a swipe ([patch](https://github.com/masterxq/pocket-debs/blob/main/qt6-declarative/patches/0002-quick-decide-the-direction-of-a-drag-by-its-angle.patch))
+- The list entry a swipe started on flashed in its pressed colour ([patch](https://github.com/masterxq/pocket-debs/blob/main/qt6-declarative/patches/0003-abstractbutton-show-a-touch-press-in-a-flickable-as-down-after-a-moment.patch))
