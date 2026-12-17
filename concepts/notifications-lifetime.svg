@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 350" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14">
+  <title>Notifications: lifetime of a card</title>
+  <defs>
+    <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1060" height="350" fill="#ffffff"/>
+
+  <!-- Start -->
+  <circle cx="50" cy="150" r="10" fill="#334155"/>
+  <text x="50" y="186" text-anchor="middle" font-size="12" fill="#334155">app sends</text>
+  <line x1="62" y1="150" x2="126" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+
+  <!-- Neu -->
+  <rect x="130" y="100" width="240" height="100" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="250" y="130" text-anchor="middle" font-size="17" font-weight="bold" fill="#7c2d12">New</text>
+  <text x="250" y="154" text-anchor="middle" font-size="13" fill="#7c2d12">popup, sound, vibration, LED</text>
+  <text x="250" y="174" text-anchor="middle" font-size="13" fill="#7c2d12">(do not disturb: only the card)</text>
+
+  <!-- Neu -> Offen -->
+  <line x1="372" y1="150" x2="516" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+  <text x="444" y="140" text-anchor="middle" font-size="12" fill="#334155">popup times out</text>
+
+  <!-- Offen -->
+  <rect x="520" y="80" width="250" height="140" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
+  <text x="645" y="112" text-anchor="middle" font-size="17" font-weight="bold" fill="#064e3b">In the list</text>
+  <text x="645" y="138" text-anchor="middle" font-size="13" fill="#064e3b">stays open, actions work,</text>
+  <text x="645" y="158" text-anchor="middle" font-size="13" fill="#064e3b">also on the lock screen</text>
+  <text x="645" y="178" text-anchor="middle" font-size="13" fill="#064e3b">and in the status bar</text>
+  <text x="645" y="204" text-anchor="middle" font-size="12" fill="#047857">outlives a restart of the shell</text>
+
+  <!-- Aktualisierung zurück nach Neu -->
+  <path d="M 600 78 C 560 40, 320 40, 270 96" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+  <text x="435" y="16" text-anchor="middle" font-size="12" fill="#334155">app updates the card</text>
+  <text x="435" y="34" text-anchor="middle" font-size="12" fill="#64748b">with x-kde-silent-update: stays quiet in the list</text>
+
+  <!-- Enden -->
+  <rect x="870" y="30" width="170" height="52" rx="26" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="955" y="61" text-anchor="middle" fill="#0f172a">dismissed</text>
+  <rect x="870" y="124" width="170" height="52" rx="26" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="955" y="147" text-anchor="middle" fill="#0f172a">withdrawn</text>
+  <text x="955" y="165" text-anchor="middle" fill="#0f172a">by the app</text>
+  <rect x="870" y="218" width="170" height="52" rx="26" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="955" y="241" text-anchor="middle" fill="#0f172a">tapped:</text>
+  <text x="955" y="259" text-anchor="middle" fill="#0f172a">app opens the target</text>
+  <text x="955" y="292" text-anchor="middle" font-size="12" fill="#64748b">an app that exited</text>
+  <text x="955" y="308" text-anchor="middle" font-size="12" fill="#64748b">is started by the tap</text>
+  <line x1="772" y1="112" x2="866" y2="62" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+  <line x1="772" y1="150" x2="866" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+  <line x1="772" y1="188" x2="866" y2="238" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+
+  <!-- Flüchtig -->
+  <path d="M 250 202 L 250 300 L 516 300" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#p)"/>
+  <text x="262" y="262" font-size="12" fill="#334155">transient, or a timeout</text>
+  <text x="262" y="278" font-size="12" fill="#334155">set by the app</text>
+  <rect x="520" y="274" width="250" height="52" rx="26" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="645" y="305" text-anchor="middle" fill="#0f172a">closed with its popup</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" font-family="DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14">
+  <title>Notifications: who talks to whom</title>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1060" height="600" fill="#ffffff"/>
+
+  <!-- Apps -->
+  <rect x="20" y="150" width="240" height="210" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="140" y="180" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e1b4b">Apps</text>
+  <text x="140" y="212" text-anchor="middle" fill="#1e1b4b">messenger, telephony,</text>
+  <text x="140" y="231" text-anchor="middle" fill="#1e1b4b">alarm clock, calendar …</text>
+  <line x1="40" y1="252" x2="240" y2="252" stroke="#a5b4fc"/>
+  <text x="140" y="278" text-anchor="middle" font-size="13" fill="#3730a3">keep their notification</text>
+  <text x="140" y="296" text-anchor="middle" font-size="13" fill="#3730a3">as long as the daemon runs,</text>
+  <text x="140" y="314" text-anchor="middle" font-size="13" fill="#3730a3">whatever the shell does</text>
+  <text x="140" y="342" text-anchor="middle" font-size="12" fill="#6366f1">unchanged, D-Bus standard</text>
+
+  <!-- Dienst -->
+  <rect x="410" y="110" width="260" height="290" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
+  <text x="540" y="142" text-anchor="middle" font-size="17" font-weight="bold" fill="#064e3b">plasma-notificationd</text>
+  <text x="540" y="164" text-anchor="middle" font-size="13" fill="#047857">a process of its own, no UI</text>
+  <line x1="430" y1="178" x2="650" y2="178" stroke="#6ee7b7"/>
+  <text x="430" y="204" fill="#064e3b">owns the bus name</text>
+  <text x="430" y="223" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#064e3b">org.freedesktop.Notifications</text>
+  <text x="430" y="254" fill="#064e3b">keeps for every open notification:</text>
+  <text x="442" y="275" fill="#064e3b">• content and actions</text>
+  <text x="442" y="295" fill="#064e3b">• sender</text>
+  <text x="442" y="315" fill="#064e3b">• time it came</text>
+  <text x="442" y="335" fill="#064e3b">• popup over? read?</text>
+  <text x="430" y="366" fill="#064e3b">decides nothing, shows nothing,</text>
+  <text x="430" y="385" fill="#064e3b">writes nothing to disk</text>
+
+  <!-- Shell -->
+  <rect x="820" y="40" width="220" height="330" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="930" y="70" text-anchor="middle" font-size="17" font-weight="bold" fill="#7c2d12">plasmashell</text>
+  <text x="930" y="91" text-anchor="middle" font-size="13" fill="#c2410c">may crash and restart</text>
+  <rect x="836" y="106" width="188" height="112" rx="6" fill="#ffedd5" stroke="#fdba74"/>
+  <text x="930" y="128" text-anchor="middle" font-weight="bold" fill="#7c2d12">Rules</text>
+  <text x="930" y="149" text-anchor="middle" font-size="13" fill="#7c2d12">stays after its popup</text>
+  <text x="930" y="168" text-anchor="middle" font-size="13" fill="#7c2d12">tap starts an app that exited</text>
+  <text x="930" y="187" text-anchor="middle" font-size="13" fill="#7c2d12">an update alerts again</text>
+  <text x="930" y="206" text-anchor="middle" font-size="13" fill="#7c2d12">do not disturb, per-app filters</text>
+  <rect x="836" y="228" width="188" height="60" rx="6" fill="#ffedd5" stroke="#fdba74"/>
+  <text x="930" y="252" text-anchor="middle" font-weight="bold" fill="#7c2d12">Display</text>
+  <text x="930" y="273" text-anchor="middle" font-size="13" fill="#7c2d12">popup, list, status bar</text>
+  <rect x="836" y="298" width="188" height="58" rx="6" fill="#ffedd5" stroke="#fdba74"/>
+  <text x="930" y="321" text-anchor="middle" font-weight="bold" fill="#7c2d12">Feedback</text>
+  <text x="930" y="342" text-anchor="middle" font-size="13" fill="#7c2d12">sound · vibration · LED</text>
+
+  <!-- Sperrbildschirm -->
+  <rect x="820" y="430" width="220" height="100" rx="10" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="930" y="460" text-anchor="middle" font-size="17" font-weight="bold" fill="#0f172a">Lock screen</text>
+  <text x="930" y="482" text-anchor="middle" font-size="13" fill="#334155">a process of its own, the same</text>
+  <text x="930" y="500" text-anchor="middle" font-size="13" fill="#334155">cards and filters as the list</text>
+
+  <!-- Apps <-> Dienst -->
+  <line x1="262" y1="215" x2="406" y2="215" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="334" y="190" text-anchor="middle" font-size="12" fill="#334155">send, update,</text>
+  <text x="334" y="206" text-anchor="middle" font-size="12" fill="#334155">withdraw</text>
+  <line x1="406" y1="300" x2="264" y2="300" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="334" y="320" text-anchor="middle" font-size="12" fill="#334155">tapped, reply,</text>
+  <text x="334" y="336" text-anchor="middle" font-size="12" fill="#334155">closed</text>
+
+  <!-- Dienst <-> Shell -->
+  <line x1="672" y1="170" x2="816" y2="170" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="739" y="128" text-anchor="middle" font-size="12" fill="#334155">on registration:</text>
+  <text x="739" y="144" text-anchor="middle" font-size="12" fill="#334155">all that is open,</text>
+  <text x="739" y="160" text-anchor="middle" font-size="12" fill="#334155">then every change</text>
+  <line x1="816" y1="290" x2="674" y2="290" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="739" y="310" text-anchor="middle" font-size="12" fill="#334155">tap, reply,</text>
+  <text x="739" y="326" text-anchor="middle" font-size="12" fill="#334155">dismissed,</text>
+  <text x="739" y="342" text-anchor="middle" font-size="12" fill="#334155">popup over</text>
+
+  <!-- Dienst <-> Sperrbildschirm -->
+  <path d="M 600 402 L 600 480 L 816 480" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#pfeil)" marker-start="url(#pfeil)"/>
+  <text x="708" y="470" text-anchor="middle" font-size="12" fill="#334155">open ones · tap, reply</text>
+
+  <!-- Legende -->
+  <rect x="20" y="430" width="540" height="150" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="36" y="456" font-weight="bold" fill="#0f172a">What happens when …</text>
+  <text x="36" y="482" font-size="13" fill="#0f172a">… the shell crashes?</text>
+  <text x="236" y="482" font-size="13" fill="#334155">Nothing is lost; it registers again and</text>
+  <text x="236" y="499" font-size="13" fill="#334155">shows everything, without a second sound.</text>
+  <text x="36" y="524" font-size="13" fill="#0f172a">… the daemon crashes?</text>
+  <text x="236" y="524" font-size="13" fill="#334155">What was open is gone; systemd restarts it,</text>
+  <text x="236" y="541" font-size="13" fill="#334155">the shell goes on without a restart.</text>
+  <text x="36" y="566" font-size="13" fill="#0f172a">… the phone reboots?</text>
+  <text x="236" y="566" font-size="13" fill="#334155">What was open is gone; apps send anew.</text>
+</svg>
