@@ -5,7 +5,7 @@ MediaTek Helio G95 (MT6785), codename lisbon. Kernel: mainline Linux 7.3 with ou
 
 🟢 nice to use every day · 🟡 works with limits · 🔴 missing · ⚪ not tested
 
-Last updated: 2026-12-05
+Last updated: 2026-12-20
 
 ## Living next to Android
 
@@ -50,17 +50,17 @@ merge. Camera app: omacam.
 |---|---|---|
 | Mobile data (LTE) | 🟢 | ModemManager and NetworkManager |
 | Calls | 🟢 | the call falls back to 2G; VoLTE missing |
-| SMS | 🟡 | works on LTE; SMS over IMS missing |
+| SMS | 🟢 | send, receive, delivery reports; SMS over IMS missing (only needed in networks without 2G/3G fallback) |
 | Dual SIM | 🟢 | both cards active, separate cards for calls and data |
 
 ## Wireless
 
 | Part | State | Notes |
 |---|---|---|
-| Wi-Fi | 🟢 | hotspot next to the Wi-Fi connection |
-| Bluetooth | 🟡 | on/off and scanning; pairing and audio not tested |
-| GNSS | 🟡 | positions to geoclue |
-| NFC | 🟡 | neard |
+| Wi-Fi | 🟢 | hotspot next to the Wi-Fi connection; stays connected in sleep (Wake on WLAN): traffic for the phone wakes it |
+| Bluetooth | 🟢 | pairing, music (A2DP), headset with microphone (HFP, mSBC and CVSD) |
+| GNSS | 🟡 | positions to geoclue; first fix takes minutes, later fixes about 25 s; satellite data (EPO) downloaded daily |
+| NFC | 🟡 | reads tags and cards through neard; no card emulation (payment) |
 
 ## Sensors and input
 
@@ -79,7 +79,7 @@ merge. Camera app: omacam.
 |---|---|---|
 | Speaker, earpiece, microphones | 🟢 | PipeWire |
 | Call audio | 🟢 | |
-| Headset over Bluetooth | ⚪ | |
+| Headset over Bluetooth | 🟢 | music and calls (HFP), answer and hang up on the headset |
 
 ## Power
 
@@ -87,7 +87,7 @@ merge. Camera app: omacam.
 |---|---|---|
 | Battery gauge | 🟢 | own driver: percent, energy, power, capacity learning |
 | Charging | 🟢 | up to 3 A, USB-PD 9 V, OTG |
-| Sleep | 🟢 | deep sleep at 10 to 19 mA |
+| Sleep | 🟢 | deep sleep at 10 to 19 mA; calls, SMS and Wi-Fi traffic wake it |
 | CPU frequency | 🟢 | |
 | Thermal | 🟢 | throttles CPU and GPU |
 
