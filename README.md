@@ -21,15 +21,15 @@ The name is a little Tux: Linux, small enough for your pocket.
   ([lull](https://github.com/masterxq/lull)), so messages arrive without keeping the phone awake.
 - **Back navigation:** a system-wide back button in the navigation bar. In the adapted apps it first closes the
   topmost thing (a menu, a selection, a search) and only then goes back a page.
-- **Android Auto:** the phone works as the phone side of Android Auto in the car.
+- **Android Auto:** the phone works as the phone side of Android Auto in the car ([linauto](https://github.com/masterxq/linauto)).
 - **Dual SIM:** two SIM cards at once, with separate choices for calls and data ([how it works](dual-sim.md)).
 - **Signal:** [Sigmo](https://github.com/masterxq/sigmo), a Signal client made for Plasma Mobile.
-- **Keyboard:** Keyloom, an on-screen keyboard with word prediction that learns as you type and on-device dictation.
-- **Camera:** photos as good as with the stock firmware, partly better: omacam uses the hardware image processor
+- **Keyboard:** [Keyloom](https://github.com/masterxq/keyloom), an on-screen keyboard with word prediction that learns as you type and on-device dictation.
+- **Camera:** photos as good as with the stock firmware, partly better: [omacam](https://github.com/masterxq/omacam) uses the hardware image processor
   directly through libcamera, with multi-frame merge and phase-detect autofocus.
 - **Up to date:** our adapted Debian packages follow Debian automatically every week; the patches are reapplied and
   rebuilt, and a package only changes when everything still builds.
-- **116 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
+- **120 bugs fixed** in Plasma Mobile, KWin, Mesa and the apps around them: [list by component](fixes.md).
 
 ## Concepts
 
@@ -47,24 +47,24 @@ works smoothly.
 | Drivers for one device (Moto G60s) | 🟢 | [driver state](devices/moto-g60s.md) |
 | Mobile data | 🟢 | |
 | Wi-Fi | 🟢 | |
-| Calls | 🟢 | no VoLTE yet |
-| SMS | 🟡 | |
+| Standby time | 🟢 | up to 17 days, optimized with [lull](https://github.com/masterxq/lull) |
+| Calls | 🟢 | on the phone, with a headset or in the car with [linauto](https://github.com/masterxq/linauto); no VoLTE yet |
+| SMS | 🟢 | patched Spacebar, also in the car with [linauto](https://github.com/masterxq/linauto) |
 | GPU and games | 🟢 | Vulkan 1.3 (PanVK), OpenGL ES 3.1 |
 | Camera | 🟢 | all four cameras on the hardware image processor; photos as good as the stock firmware, partly better |
-| Signal | 🟢 | Sigmo |
+| Signal | 🟢 | [Sigmo](https://github.com/masterxq/sigmo) |
 | Other messengers | 🟡 | |
 | Telegram | 🔴 | desktop app |
 | WhatsApp | – | not planned |
 | App navigation | 🟡 | |
-| Use in the car | 🟡 | Android Auto |
+| Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
 | Videos | 🟡 | standard video player |
 | Music | ⚪ | |
-| Browser | 🟡 | standard Linux app |
-| Mail | 🟡 | standard Linux app |
+| Browser | 🟡 | Firefox adapted for phones |
+| Mail | 🟡 | [Postling](https://github.com/masterxq/postling) |
 | Calendar | 🟡 | standard Linux app |
-| Navigation | 🟡 | standard Linux app |
-| Installation | 🟡 | |
-| Easy installer | 🟡 | not published |
+| Navigation | 🟡 | standard Linux app; weak traffic data without a large provider such as Google |
+| Easy installer | 🟡 | [tuxling-installer](https://github.com/masterxq/tuxling-installer); some calibration data still missing |
 | Online banking | 🟡 | proof of concept, not published |
 
 "Standard Linux app" means the program as Debian ships it: it works, but it was made for the desktop and is
