@@ -60,8 +60,8 @@ works smoothly.
 | Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
 | Videos | 🟡 | standard video player |
 | Music | ⚪ | |
-| Browser | 🟡 | Firefox adapted for phones |
-| Mail | 🟡 | [Postling](https://github.com/masterxq/postling) |
+| Browser | 🟢 | Firefox adapted for phones |
+| Mail | 🟢 | [Postling](https://github.com/masterxq/postling) |
 | Calendar | 🟡 | standard Linux app |
 | Navigation | 🟡 | standard Linux app; weak traffic data without a large provider such as Google |
 | Easy installer | 🟡 | [tuxling-installer](https://github.com/masterxq/tuxling-installer); some calibration data still missing |
