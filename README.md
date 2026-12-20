@@ -59,7 +59,7 @@ works smoothly.
 | App navigation | 🟡 | |
 | Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
 | Videos | 🟡 | standard video player |
-| Music | ⚪ | |
+| Music | 🟡 | proof of concept in non-free |
 | Browser | 🟢 | Firefox adapted for phones |
 | Mail | 🟢 | [Postling](https://github.com/masterxq/postling) |
 | Calendar | 🟡 | standard Linux app |
