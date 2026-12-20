@@ -51,7 +51,7 @@ works smoothly.
 | Calls | 🟢 | on the phone, with a headset or in the car with [linauto](https://github.com/masterxq/linauto); no VoLTE yet |
 | SMS | 🟢 | patched Spacebar, also in the car with [linauto](https://github.com/masterxq/linauto) |
 | GPU and games | 🟢 | Vulkan 1.3 (PanVK), OpenGL ES 3.1 |
-| Camera | 🟢 | good hardware support with the image processor (ISP); photos as good as the stock firmware, partly better, for example zoom |
+| Camera | 🟢 | good hardware support with the image processor (ISP); photos partly better than stock |
 | Signal | 🟢 | [Sigmo](https://github.com/masterxq/sigmo) |
 | Other messengers | 🟡 | |
 | Telegram | 🔴 | desktop app |
