@@ -64,6 +64,7 @@ works smoothly.
 | Mail | 🟢 | [Postling](https://github.com/masterxq/postling) |
 | Calendar | 🟡 | standard Linux app |
 | Navigation | 🟡 | standard Linux app; weak traffic data without a large provider such as Google |
+| App store | 🟡 | Discover over apt: does not tell apps made for phones from desktop apps; our package repository has no app metadata (icons, descriptions) yet |
 | Easy installer | 🟡 | [tuxling-installer](https://github.com/masterxq/tuxling-installer); some calibration data still missing |
 | Online banking | 🟡 | proof of concept, not published |
 
