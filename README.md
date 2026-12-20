@@ -58,7 +58,7 @@ works smoothly.
 | WhatsApp | – | not planned |
 | App navigation | 🟡 | |
 | Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
-| Videos | 🟡 | standard video player |
+| Videos | 🟢 | hardware video decoder, also in the browser; the standard video player is usable |
 | Music | 🟡 | proof of concept in non-free |
 | Browser | 🟢 | Firefox adapted for phones |
 | Mail | 🟢 | [Postling](https://github.com/masterxq/postling) |
