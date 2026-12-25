@@ -51,7 +51,7 @@ works smoothly.
 | Mobile data | 🟢 | |
 | Wi-Fi | 🟢 | |
 | Standby time | 🟢 | up to 17 days, optimized with [lull](https://github.com/masterxq/lull) |
-| Charging | 🟢 | up to 3 A, USB-PD 9 V, also with the phone switched off; charging screen [Wattling](https://github.com/masterxq/wattling) |
+| Charging | 🟢 | charging screen [Wattling](https://github.com/masterxq/wattling), also with the phone switched off |
 | Calls | 🟢 | on the phone, with a headset or in the car with [linauto](https://github.com/masterxq/linauto); no VoLTE yet |
 | SMS | 🟢 | patched Spacebar, also in the car with [linauto](https://github.com/masterxq/linauto) |
 | GPU and games | 🟢 | Vulkan 1.3 (PanVK), OpenGL ES 3.1 |
