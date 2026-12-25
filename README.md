@@ -24,6 +24,7 @@ The name is a little Tux: Linux, small enough for your pocket.
 - **Android Auto:** the phone works as the phone side of Android Auto in the car ([linauto](https://github.com/masterxq/linauto)).
 - **Dual SIM:** two SIM cards at once, with separate choices for calls and data ([how it works](dual-sim.md)).
 - **Signal:** [Sigmo](https://github.com/masterxq/sigmo), a Signal client made for Plasma Mobile.
+- **Telegram:** [Teleling](https://github.com/masterxq/teleling), a native Telegram client for Plasma Mobile.
 - **Keyboard:** [Keyloom](https://github.com/masterxq/keyloom), an on-screen keyboard with word prediction that learns as you type and on-device dictation.
 - **Charging:** a charging screen that shows the power as a speedometer ([Wattling](https://github.com/masterxq/wattling)),
   also while the phone is switched off.
@@ -57,7 +58,7 @@ works smoothly.
 | Camera | 🟢 | good hardware support with the image processor (ISP); partly better than stock |
 | Signal | 🟢 | [Sigmo](https://github.com/masterxq/sigmo) |
 | Other messengers | 🟡 | |
-| Telegram | 🔴 | desktop app; own client [Teleling](https://github.com/masterxq/teleling) in an early stage |
+| Telegram | 🟢 | [Teleling](https://github.com/masterxq/teleling) |
 | WhatsApp | – | not planned |
 | App navigation | 🟡 | |
 | Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
