@@ -5,12 +5,13 @@ MediaTek Helio G95 (MT6785), codename lisbon. Kernel: mainline Linux 7.3 with ou
 
 🟢 nice to use every day · 🟡 works with limits · 🔴 missing · ⚪ not tested
 
-Last updated: 2026-12-20
+Last updated: 2026-12-25
 
 ## Living next to Android
 
-Linux lives behind Android's user data and starts from the first boot slot; Android stays on the second slot and
-keeps all its data. A "Start Android" entry switches over. The installer is not published yet.
+Linux lives behind Android's user data and starts from one of the two boot slots; Android stays on the other one and
+keeps all its data. A "Start Android" entry switches over. Installation:
+[tuxling-installer](https://github.com/masterxq/tuxling-installer).
 
 ## Display and graphics
 
@@ -86,7 +87,7 @@ merge. Camera app: omacam.
 | Part | State | Notes |
 |---|---|---|
 | Battery gauge | 🟢 | own driver: percent, energy, power, capacity learning |
-| Charging | 🟢 | up to 3 A, USB-PD 9 V, OTG |
+| Charging | 🟢 | up to 3 A, USB-PD 9 V, charge limit, OTG; charging screen, also with the phone switched off |
 | Sleep | 🟢 | deep sleep at 10 to 19 mA; calls, SMS and Wi-Fi traffic wake it |
 | CPU frequency | 🟢 | |
 | Thermal | 🟢 | throttles CPU and GPU |

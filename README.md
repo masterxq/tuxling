@@ -25,6 +25,8 @@ The name is a little Tux: Linux, small enough for your pocket.
 - **Dual SIM:** two SIM cards at once, with separate choices for calls and data ([how it works](dual-sim.md)).
 - **Signal:** [Sigmo](https://github.com/masterxq/sigmo), a Signal client made for Plasma Mobile.
 - **Keyboard:** [Keyloom](https://github.com/masterxq/keyloom), an on-screen keyboard with word prediction that learns as you type and on-device dictation.
+- **Charging:** a charging screen that shows the power as a speedometer ([Wattling](https://github.com/masterxq/wattling)),
+  also while the phone is switched off.
 - **Camera:** photos as good as with the stock firmware, partly better: [omacam](https://github.com/masterxq/omacam) uses the hardware image processor
   directly through libcamera, with multi-frame merge and phase-detect autofocus.
 - **Up to date:** our adapted Debian packages follow Debian automatically every week; the patches are reapplied and
@@ -48,13 +50,14 @@ works smoothly.
 | Mobile data | 🟢 | |
 | Wi-Fi | 🟢 | |
 | Standby time | 🟢 | up to 17 days, optimized with [lull](https://github.com/masterxq/lull) |
+| Charging | 🟢 | up to 3 A, USB-PD 9 V, also with the phone switched off; charging screen [Wattling](https://github.com/masterxq/wattling) |
 | Calls | 🟢 | on the phone, with a headset or in the car with [linauto](https://github.com/masterxq/linauto); no VoLTE yet |
 | SMS | 🟢 | patched Spacebar, also in the car with [linauto](https://github.com/masterxq/linauto) |
 | GPU and games | 🟢 | Vulkan 1.3 (PanVK), OpenGL ES 3.1 |
 | Camera | 🟢 | good hardware support with the image processor (ISP); partly better than stock |
 | Signal | 🟢 | [Sigmo](https://github.com/masterxq/sigmo) |
 | Other messengers | 🟡 | |
-| Telegram | 🔴 | desktop app |
+| Telegram | 🔴 | desktop app; own client [Teleling](https://github.com/masterxq/teleling) in an early stage |
 | WhatsApp | – | not planned |
 | App navigation | 🟡 | |
 | Use in the car | 🟢 | Android Auto with [linauto](https://github.com/masterxq/linauto), in compatible cars |
