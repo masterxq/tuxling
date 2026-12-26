@@ -87,7 +87,7 @@ merge. Camera app: omacam.
 | Part | State | Notes |
 |---|---|---|
 | Battery gauge | 🟢 | own driver: percent, energy, power, capacity learning |
-| Charging | 🟢 | up to 3 A at USB-PD 9 V, direct charging up to 5.5 A at PPS chargers, charge limit, OTG; charging screen, also with the phone switched off |
+| Charging | 🟢 | up to 3 A at USB-PD 9 V, Quick Charge 2.0 at 9 V, direct charging up to 5.5 A at PPS chargers, charge limit, OTG; charging screen, also with the phone switched off |
 | Sleep | 🟢 | deep sleep at 10 to 19 mA; calls, SMS and Wi-Fi traffic wake it |
 | CPU frequency | 🟢 | |
 | Thermal | 🟢 | throttles CPU and GPU |
